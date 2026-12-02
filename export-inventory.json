@@ -1,0 +1,31 @@
+{
+  "html_pages": 23,
+  "local_images_converted": 5,
+  "assets": [
+    {
+      "file": "image.png",
+      "original_bytes": 714536,
+      "webp_bytes": 199354
+    },
+    {
+      "file": "image 1.png",
+      "original_bytes": 137632,
+      "webp_bytes": 27352
+    },
+    {
+      "file": "image 2.png",
+      "original_bytes": 195302,
+      "webp_bytes": 64848
+    },
+    {
+      "file": "1000001284.jpg",
+      "original_bytes": 1203663,
+      "webp_bytes": 206506
+    },
+    {
+      "file": "1000001374.png",
+      "original_bytes": 113742,
+      "webp_bytes": 33668
+    }
+  ]
+}
